@@ -54,5 +54,6 @@ jobs:
           # Despliegue de la Web
           kubectl apply -f web-deployment.yaml
           kubectl apply -f web-service.yaml
+          kubectl apply -f pod-monitoring.yaml
           # La etiqueta es siempre "latest": reiniciar para usar la imagen nueva
           kubectl rollout restart deployment mlops-api-deployment mlops-web-deployment
